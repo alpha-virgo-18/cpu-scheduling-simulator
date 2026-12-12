@@ -1,0 +1,7 @@
+node_modules
+dist
+scripts/.captures
+e2e/screenshots
+test-results
+playwright-report
+lighthouse

@@ -81,8 +81,8 @@ export function formatDate(iso) {
 }
 
 export const site = {
-  // Replace with the final Vercel URL (also in index.html, public/sitemap.xml, robots.txt).
-  url: 'https://cpu-scheduling-simulator.vercel.app',
+  // Live site URL (the build also writes it into index.html; keep public/sitemap.xml and robots.txt in step).
+  url: 'https://cpu-scheduling-simulator-plum.vercel.app',
   locale: 'en',
 };
 

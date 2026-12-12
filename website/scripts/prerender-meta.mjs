@@ -1,7 +1,7 @@
 // Runs after `vite build`: writes one HTML file per page with that page's title,
 // description, canonical URL and Open Graph / Twitter tags, so link previews and crawlers
 // that do not run JavaScript see the right metadata. Vercel serves dist/features.html at
-// /features (cleanUrls); unknown paths fall back to index.html (the SPA shows its 404 page).
+// /features (cleanUrls) and dist/404.html, with status 404, for unknown paths.
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -51,6 +51,19 @@ for (const [route, meta] of Object.entries(pageMeta)) {
   const file = route === '/' ? 'index.html' : `${route.slice(1)}.html`;
   await writeFile(path.join(dist, file), html);
   written += 1;
+}
+
+// 404.html: Vercel serves it with status 404 for unknown paths; the app then shows its
+// own "page not found" screen. Not indexed.
+{
+  const notFound = template
+    .replace(
+      /<title[^>]*>[^<]*<\/title>/,
+      '<title data-static-meta>Page not found — CPU Scheduling Simulator</title>',
+    )
+    .replace(/\s*<link data-static-meta rel="canonical"[^>]*>/, '')
+    .replace('</head>', '  <meta name="robots" content="noindex" />\n  </head>');
+  await writeFile(path.join(dist, '404.html'), notFound);
 }
 
 // robots.txt and sitemap.xml live in public/; make sure they point at the same site URL.
