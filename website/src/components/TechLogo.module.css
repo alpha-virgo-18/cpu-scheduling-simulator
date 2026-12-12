@@ -1,8 +1,0 @@
-.logo {
-  flex: none;
-  object-fit: contain;
-}
-
-.mono {
-  filter: var(--logo-mono-filter);
-}

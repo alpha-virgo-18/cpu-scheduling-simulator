@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://cpu-scheduling-simulator-plum.vercel.app/sitemap.xml

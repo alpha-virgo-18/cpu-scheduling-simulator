@@ -11,6 +11,10 @@ every run can be saved, reopened and exported.
 
 Windows desktop app · Python 3.12+ · PySide6 · Matplotlib · SQLite
 
+**Download:** [cpu-scheduling-simulator-plum.vercel.app](https://cpu-scheduling-simulator-plum.vercel.app)
+(Windows 10/11 installer, from the [latest release](https://github.com/alpha-virgo-18/cpu-scheduling-simulator/releases/latest)) ·
+Website source: [cpu-scheduling-simulator-website](https://github.com/alpha-virgo-18/cpu-scheduling-simulator-website)
+
 > **This is an educational simulation.** It models scheduling on a single
 > simulated CPU. It does not read, control or modify the Windows scheduler or any
 > real process. The only real readings in the app are the clearly labelled

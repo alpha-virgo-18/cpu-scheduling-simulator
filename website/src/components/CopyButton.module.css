@@ -1,9 +1,0 @@
-.button {
-  flex: none;
-  min-width: 96px;
-}
-
-.copied {
-  --btn-border: var(--success);
-  --btn-fg: var(--success);
-}
