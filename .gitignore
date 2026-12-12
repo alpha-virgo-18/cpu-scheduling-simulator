@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environment
+venv/
+.venv/
+
+# Test / tool caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local application data (created at runtime)
+cpu_scheduler.db
+cpu_scheduler.db-journal
+settings.json
+session.json
+cpu_scheduler.*.db
+exports/*
+!exports/.gitkeep
+
+# Desktop-app build output (packaging/build.py)
+build/
+
+
+# Editors / OS
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
+
+# Google OAuth client (identifies your Google Cloud project; never commit)
+config/google_oauth_client.json

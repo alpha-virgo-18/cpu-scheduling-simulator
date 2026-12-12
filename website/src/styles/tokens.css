@@ -1,0 +1,144 @@
+/* Design tokens. Colours follow the desktop app's own palettes (gui/theme.py):
+   light = page #f4f6f9, white cards, ink #14213d, accent #257de0;
+   dark  = window #0f1115, surfaces #1a1d24, borders #2a2f3a.
+   Text/background pairs meet WCAG 2.2 AA (4.5:1 for body text). */
+
+:root {
+  color-scheme: light;
+
+  /* Type: the system font stack only — Segoe UI on Windows, the platform font elsewhere. */
+  --font-sans:
+    'Segoe UI Variable Text', 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial,
+    sans-serif;
+  --font-display:
+    'Segoe UI Variable Display', 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial,
+    sans-serif;
+  --font-mono:
+    'Cascadia Mono', 'Cascadia Code', Consolas, ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+  --fs-xs: 0.8125rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: 1.0625rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: 1.5rem;
+  --fs-2xl: clamp(1.75rem, 1.45rem + 1.1vw, 2.25rem);
+  --fs-3xl: clamp(2.125rem, 1.55rem + 2.5vw, 3.375rem);
+  --lh-tight: 1.15;
+  --lh-snug: 1.35;
+  --lh-body: 1.6;
+
+  /* Spacing (4 px grid). */
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.25rem;
+  --s-6: 1.5rem;
+  --s-8: 2rem;
+  --s-10: 2.5rem;
+  --s-12: 3rem;
+  --s-16: 4rem;
+  --s-20: 5rem;
+  --s-24: 6rem;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  --container: 1200px;
+  --container-narrow: 800px;
+  --header-h: 64px;
+
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur-fast: 120ms;
+  --dur: 220ms;
+  --dur-slow: 480ms;
+
+  /* Brand */
+  --brand: #257de0;
+  --ink: #14213d;
+
+  /* Light theme */
+  --bg: #f4f6f9;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #eef1f6;
+  --bg-inset: #e7ebf1;
+  --bg-band: #14213d;
+  --border: #e1e5eb;
+  --border-strong: #cdd4de;
+
+  --text: #14213d;
+  --text-secondary: #46526a;
+  --text-muted: #5b667a;
+  --text-on-band: #ffffff;
+  --text-on-band-muted: #c3cde0;
+
+  --accent: #2370cd;
+  --accent-hover: #1b64be;
+  --accent-active: #17559f;
+  --accent-contrast: #ffffff;
+  --accent-soft: rgba(37, 125, 224, 0.1);
+  --accent-text: #1b64be;
+  --focus: #257de0;
+
+  --success: #0d7a2c;
+  --success-soft: rgba(13, 122, 44, 0.1);
+  --warning: #8a5800;
+  --warning-soft: #fff4dc;
+  --warning-border: #f0d08a;
+  --danger: #c62f30;
+
+  --shadow-sm: 0 1px 2px rgba(20, 33, 61, 0.06), 0 1px 1px rgba(20, 33, 61, 0.04);
+  --shadow-md: 0 6px 16px -6px rgba(20, 33, 61, 0.12), 0 2px 4px rgba(20, 33, 61, 0.05);
+  --shadow-lg: 0 24px 48px -16px rgba(20, 33, 61, 0.24), 0 6px 14px rgba(20, 33, 61, 0.07);
+
+  --header-bg: rgba(255, 255, 255, 0.9);
+  --code-bg: #14213d;
+  --code-text: #e6ebf5;
+  --logo-mono-filter: none;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #0f1115;
+  --bg-elevated: #1a1d24;
+  --bg-subtle: #14171c;
+  --bg-inset: #20242c;
+  --bg-band: #13161b;
+  --border: #2a2f3a;
+  --border-strong: #3a414f;
+
+  --text: #efefef;
+  --text-secondary: #b9bfca;
+  --text-muted: #a0a6b1;
+  --text-on-band: #ffffff;
+  --text-on-band-muted: #b9bfca;
+
+  --accent: #2370cd;
+  --accent-hover: #2f7fe0;
+  --accent-active: #1b64be;
+  --accent-contrast: #ffffff;
+  --accent-soft: rgba(51, 140, 237, 0.16);
+  --accent-text: #6aabf1;
+  --focus: #6aabf1;
+
+  --success: #53c556;
+  --success-soft: rgba(83, 197, 86, 0.12);
+  --warning: #fbb315;
+  --warning-soft: rgba(251, 179, 21, 0.1);
+  --warning-border: rgba(251, 179, 21, 0.35);
+  --danger: #eb6263;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 6px 16px -6px rgba(0, 0, 0, 0.55), 0 2px 4px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 24px 48px -16px rgba(0, 0, 0, 0.7), 0 6px 14px rgba(0, 0, 0, 0.35);
+
+  --header-bg: rgba(15, 17, 21, 0.88);
+  --code-bg: #0b0d10;
+  --code-text: #e6ebf5;
+  /* Monochrome dark marks (GitHub) turn white on dark backgrounds. */
+  --logo-mono-filter: invert(1) brightness(1.6);
+}

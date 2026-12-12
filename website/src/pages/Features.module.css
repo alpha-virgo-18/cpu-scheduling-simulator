@@ -1,0 +1,87 @@
+.featureSection {
+  padding-block: var(--s-16);
+}
+
+.row {
+  display: grid;
+  gap: var(--s-10);
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  .row {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    gap: var(--s-12);
+  }
+
+  .reverse .copy {
+    order: 2;
+  }
+}
+
+.title {
+  font-size: var(--fs-2xl);
+}
+
+.lead {
+  margin-top: var(--s-3);
+}
+
+.bullets {
+  margin-top: var(--s-6);
+}
+
+.algoTable {
+  min-width: 900px;
+}
+
+.algoShort {
+  display: block;
+  font-family: var(--font-display);
+  font-size: var(--fs-base);
+}
+
+.algoName {
+  display: block;
+  margin-top: 2px;
+  color: var(--text-muted);
+  font-weight: 500;
+  font-size: var(--fs-xs);
+}
+
+.yes,
+.no {
+  display: inline-block;
+  padding: 2px var(--s-2);
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-xs);
+  font-weight: 650;
+}
+
+.yes {
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+
+.no {
+  background: var(--bg-inset);
+  color: var(--text-secondary);
+}
+
+.tableNote {
+  margin-top: var(--s-4);
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+  max-width: 80ch;
+}
+
+.after {
+  margin-top: var(--s-8);
+}
+
+.after a {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-1);
+  color: #ffffff;
+}

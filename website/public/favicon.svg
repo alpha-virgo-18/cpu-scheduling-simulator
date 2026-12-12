@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<defs>
+
+<linearGradient id="goldV" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#fff0b0"/><stop offset="0.45" stop-color="#e5b443"/>
+  <stop offset="1" stop-color="#9c6f17"/></linearGradient>
+<linearGradient id="goldH" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#fff0b0"/><stop offset="0.45" stop-color="#e5b443"/>
+  <stop offset="1" stop-color="#9c6f17"/></linearGradient>
+<linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#4a5f8c"/><stop offset="1" stop-color="#18203a"/></linearGradient>
+<linearGradient id="bevel" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/>
+  <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.06"/>
+  <stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient>
+<linearGradient id="die" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#0d1424"/><stop offset="1" stop-color="#1f2c4c"/></linearGradient>
+<linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+  <stop offset="0.55" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="63.0" y="14" width="26" height="36" rx="5" fill="url(#goldV)"/>
+<rect x="63.0" y="206" width="26" height="36" rx="5" fill="url(#goldV)"/>
+<rect x="14" y="63.0" width="36" height="26" rx="5" fill="url(#goldH)"/>
+<rect x="206" y="63.0" width="36" height="26" rx="5" fill="url(#goldH)"/>
+<rect x="115.0" y="14" width="26" height="36" rx="5" fill="url(#goldV)"/>
+<rect x="115.0" y="206" width="26" height="36" rx="5" fill="url(#goldV)"/>
+<rect x="14" y="115.0" width="36" height="26" rx="5" fill="url(#goldH)"/>
+<rect x="206" y="115.0" width="36" height="26" rx="5" fill="url(#goldH)"/>
+<rect x="167.0" y="14" width="26" height="36" rx="5" fill="url(#goldV)"/>
+<rect x="167.0" y="206" width="26" height="36" rx="5" fill="url(#goldV)"/>
+<rect x="14" y="167.0" width="36" height="26" rx="5" fill="url(#goldH)"/>
+<rect x="206" y="167.0" width="36" height="26" rx="5" fill="url(#goldH)"/>
+<rect x="44" y="44" width="168" height="168" rx="26" fill="url(#body)" stroke="#0d1220" stroke-width="6"/>
+<rect x="80" y="80" width="96" height="96" rx="14" fill="url(#die)"/>
+<rect x="92" y="94" width="44" height="20" rx="5" fill="#338ced"/>
+<rect x="120" y="118" width="40" height="20" rx="5" fill="#e76624"/>
+<rect x="104" y="142" width="34" height="20" rx="5" fill="#00a888"/>
+</svg>

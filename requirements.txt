@@ -1,0 +1,8 @@
+PySide6>=6.8
+matplotlib>=3.9
+numpy>=2.0
+psutil>=6.0
+reportlab>=4.2
+pytest>=8.0
+google-auth>=2.35
+requests>=2.32

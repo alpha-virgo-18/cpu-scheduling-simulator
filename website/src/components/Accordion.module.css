@@ -1,0 +1,60 @@
+.accordion {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--bg-elevated);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.item + .item {
+  border-top: 1px solid var(--border);
+}
+
+.heading {
+  font-size: var(--fs-md);
+  font-weight: 600;
+}
+
+.trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-4);
+  width: 100%;
+  min-height: 60px;
+  padding: var(--s-4) var(--s-6);
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.trigger:hover {
+  background: var(--bg-subtle);
+}
+
+.trigger:focus-visible {
+  outline-offset: -3px;
+}
+
+.chevron {
+  flex: none;
+  color: var(--text-muted);
+  transition: transform var(--dur) var(--ease);
+}
+
+.open .chevron {
+  transform: rotate(180deg);
+}
+
+.panel {
+  padding: 0 var(--s-6) var(--s-5);
+  color: var(--text-secondary);
+  animation: fade-up var(--dur) var(--ease) both;
+}
+
+.panel p {
+  max-width: 72ch;
+}

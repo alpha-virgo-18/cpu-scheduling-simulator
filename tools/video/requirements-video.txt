@@ -1,0 +1,4 @@
+# Extra packages for the demo-video tools (tools/video/), on top of requirements.txt.
+# Install into the project venv:  venv\Scripts\python.exe -m pip install -r tools\video\requirements-video.txt
+edge-tts==7.4.2         # Microsoft neural voice (online: sends the narration text only)
+imageio-ffmpeg==0.8.2   # bundled ffmpeg with libx264 (no system install needed)

@@ -1,0 +1,64 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--s-2);
+}
+
+.center {
+  align-items: center;
+  text-align: center;
+}
+
+.button {
+  min-width: 260px;
+}
+
+.secondary {
+  --btn-bg: var(--bg-elevated);
+  --btn-fg: var(--accent-text);
+  --btn-border: var(--accent);
+}
+
+.meta {
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+}
+
+.note {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-2);
+  max-width: 34rem;
+  padding: var(--s-2) var(--s-3);
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  color: var(--text);
+  font-size: var(--fs-sm);
+}
+
+.note svg {
+  flex: none;
+  margin-top: 2px;
+  color: var(--accent-text);
+}
+
+/* On the dark band of the final call to action. */
+.onBand .meta {
+  color: var(--text-on-band-muted);
+}
+
+.onBand .note {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-on-band);
+}
+
+.onBand .note svg {
+  color: #8fc0f5;
+}
+
+.onBand .secondary {
+  --btn-bg: transparent;
+  --btn-fg: #ffffff;
+  --btn-border: rgba(255, 255, 255, 0.6);
+}

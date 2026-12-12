@@ -1,0 +1,29 @@
+# Dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Test output
+playwright-report/
+test-results/
+e2e/screenshots/
+lighthouse/
+
+# Raw app captures (optimised copies live in public/screenshots/)
+scripts/.captures/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editors / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.sw?
+
+# Vercel
+.vercel/

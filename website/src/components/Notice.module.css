@@ -1,0 +1,31 @@
+.notice {
+  display: flex;
+  gap: var(--s-4);
+  padding: var(--s-5) var(--s-6);
+  border: 1px solid var(--warning-border);
+  border-left: 4px solid var(--warning);
+  border-radius: var(--radius-md);
+  background: var(--warning-soft);
+}
+
+.icon {
+  flex: none;
+  margin-top: 2px;
+  color: var(--warning);
+}
+
+.title {
+  font-weight: 650;
+  color: var(--text);
+  margin-bottom: var(--s-1);
+}
+
+.text {
+  color: var(--text-secondary);
+}
+
+.compact {
+  padding: var(--s-3) var(--s-4);
+  gap: var(--s-3);
+  font-size: var(--fs-sm);
+}

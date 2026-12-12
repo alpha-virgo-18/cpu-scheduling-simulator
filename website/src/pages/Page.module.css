@@ -1,0 +1,206 @@
+/* Shared layout for the content pages (guide, legal, developer). */
+
+.grid2 {
+  display: grid;
+  gap: var(--s-5);
+}
+
+@media (min-width: 768px) {
+  .grid2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1100px) {
+  .grid3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.tile {
+  padding: var(--s-6);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--bg-elevated);
+  box-shadow: var(--shadow-sm);
+}
+
+.tileTitle {
+  font-size: var(--fs-md);
+  margin-bottom: var(--s-2);
+}
+
+.tileText {
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+.numbered {
+  list-style: none;
+  padding: 0;
+  counter-reset: item;
+  display: grid;
+  gap: var(--s-3);
+  max-width: 860px;
+}
+
+.numbered > li {
+  counter-increment: item;
+  position: relative;
+  padding: var(--s-4) var(--s-5) var(--s-4) calc(var(--s-5) + 2.5rem);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--bg-elevated);
+  color: var(--text-secondary);
+}
+
+.numbered > li::before {
+  content: counter(item);
+  position: absolute;
+  left: var(--s-4);
+  top: var(--s-4);
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--accent-contrast);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+}
+
+.keys {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: var(--s-1);
+  align-items: center;
+}
+
+.manual {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-6);
+  padding: var(--s-6) var(--s-8);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--bg-elevated);
+  box-shadow: var(--shadow-sm);
+}
+
+.manualIcon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-md);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+
+.manualText {
+  flex: 1 1 280px;
+}
+
+.manualText h3 {
+  font-size: var(--fs-lg);
+}
+
+.manualText p {
+  margin-top: var(--s-1);
+  color: var(--text-secondary);
+}
+
+.legal {
+  max-width: 760px;
+}
+
+.legal h2 {
+  margin-top: var(--s-12);
+  font-size: var(--fs-xl);
+  scroll-margin-top: calc(var(--header-h) + var(--s-4));
+}
+
+.legal h2:first-child {
+  margin-top: 0;
+}
+
+.legal h3 {
+  margin-top: var(--s-6);
+  font-size: var(--fs-md);
+}
+
+.legal p,
+.legal li {
+  color: var(--text-secondary);
+}
+
+.legal p,
+.legal ul,
+.legal ol {
+  margin-top: var(--s-3);
+}
+
+.legal ul,
+.legal ol {
+  padding-left: var(--s-6);
+  display: grid;
+  gap: var(--s-2);
+}
+
+.legal strong {
+  color: var(--text);
+}
+
+.updated {
+  margin-top: var(--s-4);
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+}
+
+.licenseText {
+  white-space: pre-wrap;
+  font-size: var(--fs-sm);
+  line-height: 1.75;
+  max-width: 80ch;
+}
+
+.callout {
+  margin-top: var(--s-10);
+  padding: var(--s-6);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--bg-subtle);
+}
+
+.callout h2,
+.callout h3 {
+  font-size: var(--fs-md);
+  margin: 0 0 var(--s-2);
+}
+
+.callout p {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-3);
+  margin-top: var(--s-5);
+}
+
+.note {
+  margin-top: var(--s-5);
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+  max-width: 860px;
+}
+
+.plainList {
+  list-style: none;
+  padding: 0;
+}

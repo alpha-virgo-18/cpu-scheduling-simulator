@@ -1,0 +1,29 @@
+.wrap {
+  padding-block: var(--s-20);
+  text-align: center;
+}
+
+.logo {
+  margin: 0 auto var(--s-6);
+}
+
+.code {
+  color: var(--accent-text);
+  font-family: var(--font-display);
+  font-size: var(--fs-xl);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.title {
+  margin: var(--s-2) 0 var(--s-4);
+  font-size: var(--fs-2xl);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--s-3);
+  margin-top: var(--s-8);
+}

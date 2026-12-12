@@ -1,0 +1,172 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--header-bg);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: saturate(160%) blur(12px);
+  -webkit-backdrop-filter: saturate(160%) blur(12px);
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  gap: var(--s-6);
+  height: var(--header-h);
+}
+
+.desktopNav {
+  display: none;
+  flex: 1;
+}
+
+.links {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: var(--s-1);
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 var(--s-3);
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  font-size: 0.9375rem;
+  font-weight: 550;
+  text-decoration: none;
+  transition:
+    background-color var(--dur-fast) var(--ease),
+    color var(--dur-fast) var(--ease);
+}
+
+.link:hover {
+  background: var(--bg-inset);
+  color: var(--text);
+  text-decoration: none;
+}
+
+.link[aria-current='page'] {
+  color: var(--accent-text);
+  background: var(--accent-soft);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  margin-left: auto;
+}
+
+.download {
+  min-height: 40px;
+}
+
+.menuButton {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-elevated);
+  color: var(--text);
+  cursor: pointer;
+}
+
+@media (min-width: 1024px) {
+  .desktopNav {
+    display: block;
+  }
+
+  .actions {
+    margin-left: 0;
+  }
+
+  .menuButton {
+    display: none;
+  }
+}
+
+@media (max-width: 400px) {
+  .download span {
+    display: none;
+  }
+
+  .download {
+    width: 44px;
+    padding: 0;
+  }
+}
+
+.mobileMenu {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  padding: 0 var(--s-5) var(--s-6);
+  background: var(--bg-elevated);
+  overflow-y: auto;
+  animation: fade-up var(--dur) var(--ease) both;
+}
+
+.mobileHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--header-h);
+  border-bottom: 1px solid var(--border);
+}
+
+.mobileLinks {
+  list-style: none;
+  padding: var(--s-4) 0;
+}
+
+.mobileLink {
+  display: flex;
+  align-items: center;
+  min-height: 52px;
+  padding: 0 var(--s-3);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.mobileLink:hover {
+  background: var(--bg-subtle);
+}
+
+.mobileLink[aria-current='page'] {
+  color: var(--accent-text);
+  background: var(--accent-soft);
+}
+
+.mobileFoot {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  margin-top: auto;
+  padding-top: var(--s-4);
+  border-top: 1px solid var(--border);
+}
+
+.mobileFoot :global(.btn) {
+  flex: 1;
+}
+
+/* Very narrow screens: the theme toggle lives in the menu instead. */
+@media (max-width: 400px) {
+  .actions > :global(button[aria-label^='Switch to']) {
+    display: none;
+  }
+
+  .bar {
+    gap: var(--s-3);
+  }
+}
